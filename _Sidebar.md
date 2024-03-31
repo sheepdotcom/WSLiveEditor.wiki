@@ -5,5 +5,6 @@
 - [[ADD|ADD]]
 - [[REMOVE|REMOVE]]
 - [[COLOR_CHANNEL|COLOR_CHANNEL]]
+- [[SETTINGS|SETTINGS]]
 * Response:
 - [[Response|Response]]
